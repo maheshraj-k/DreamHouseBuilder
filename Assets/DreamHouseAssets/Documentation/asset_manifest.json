@@ -1,0 +1,2238 @@
+[
+  {
+    "name": "shovel",
+    "type": "model",
+    "path": "Models/Tools/shovel.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 368,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "spade",
+    "type": "model",
+    "path": "Models/Tools/spade.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 368,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "pickaxe",
+    "type": "model",
+    "path": "Models/Tools/pickaxe.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 124,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "rake",
+    "type": "model",
+    "path": "Models/Tools/rake.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 492,
+    "quality": "procedural prototype mesh",
+    "parts": 11
+  },
+  {
+    "name": "hoe",
+    "type": "model",
+    "path": "Models/Tools/hoe.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 124,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "axe",
+    "type": "model",
+    "path": "Models/Tools/axe.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 124,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "hammer",
+    "type": "model",
+    "path": "Models/Tools/hammer.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 124,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "trowel",
+    "type": "model",
+    "path": "Models/Tools/trowel.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 368,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "grass_cutter",
+    "type": "model",
+    "path": "Models/Tools/grass_cutter.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 416,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "paint_roller",
+    "type": "model",
+    "path": "Models/Tools/paint_roller.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 192,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "paint_brush",
+    "type": "model",
+    "path": "Models/Tools/paint_brush.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 72,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "spirit_level",
+    "type": "model",
+    "path": "Models/Tools/spirit_level.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 24,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "measuring_tape",
+    "type": "model",
+    "path": "Models/Tools/measuring_tape.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 332,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "crowbar",
+    "type": "model",
+    "path": "Models/Tools/crowbar.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 96,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "wheelbarrow",
+    "type": "model",
+    "path": "Models/Tools/wheelbarrow.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 264,
+    "quality": "procedural prototype mesh",
+    "parts": 7
+  },
+  {
+    "name": "concrete_mixer",
+    "type": "model",
+    "path": "Models/Machinery/concrete_mixer.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 460,
+    "quality": "procedural prototype mesh",
+    "parts": 10
+  },
+  {
+    "name": "water_bucket",
+    "type": "model",
+    "path": "Models/Tools/water_bucket.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 832,
+    "quality": "procedural prototype mesh",
+    "parts": 17
+  },
+  {
+    "name": "ladder",
+    "type": "model",
+    "path": "Models/Tools/ladder.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 576,
+    "quality": "procedural prototype mesh",
+    "parts": 12
+  },
+  {
+    "name": "scaffolding",
+    "type": "model",
+    "path": "Models/Tools/scaffolding.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 588,
+    "quality": "procedural prototype mesh",
+    "parts": 13
+  },
+  {
+    "name": "brick",
+    "type": "model",
+    "path": "Models/Materials/brick.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "concrete_block",
+    "type": "model",
+    "path": "Models/Materials/concrete_block.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "wood_plank",
+    "type": "model",
+    "path": "Models/Materials/wood_plank.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "floor_tile",
+    "type": "model",
+    "path": "Models/Materials/floor_tile.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "concrete_slab",
+    "type": "model",
+    "path": "Models/Structure/concrete_slab.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "pillar",
+    "type": "model",
+    "path": "Models/Structure/pillar.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "beam",
+    "type": "model",
+    "path": "Models/Structure/beam.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "formwork_panel",
+    "type": "model",
+    "path": "Models/Materials/formwork_panel.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "switchboard",
+    "type": "model",
+    "path": "Models/Structure/switchboard.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "glass_panel",
+    "type": "model",
+    "path": "Models/Structure/glass_panel.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 12,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "cement_bag",
+    "type": "model",
+    "path": "Models/Materials/cement_bag.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 332,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "sand_pile",
+    "type": "model",
+    "path": "Models/Materials/sand_pile.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 6496,
+    "quality": "procedural prototype mesh",
+    "parts": 21
+  },
+  {
+    "name": "gravel_pile",
+    "type": "model",
+    "path": "Models/Materials/gravel_pile.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 6496,
+    "quality": "procedural prototype mesh",
+    "parts": 21
+  },
+  {
+    "name": "soil_pile",
+    "type": "model",
+    "path": "Models/Materials/soil_pile.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 6496,
+    "quality": "procedural prototype mesh",
+    "parts": 21
+  },
+  {
+    "name": "steel_rebar",
+    "type": "model",
+    "path": "Models/Materials/steel_rebar.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 48,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "water_pipe",
+    "type": "model",
+    "path": "Models/Materials/water_pipe.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 48,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "electrical_conduit",
+    "type": "model",
+    "path": "Models/Materials/electrical_conduit.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 48,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "paint_bucket",
+    "type": "model",
+    "path": "Models/Materials/paint_bucket.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 112,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "water_tank",
+    "type": "model",
+    "path": "Models/Materials/water_tank.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 112,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "mortar_bucket",
+    "type": "model",
+    "path": "Models/Materials/mortar_bucket.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 112,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "rebar_cage",
+    "type": "model",
+    "path": "Models/Structure/rebar_cage.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 2688,
+    "quality": "procedural prototype mesh",
+    "parts": 56
+  },
+  {
+    "name": "wooden_door",
+    "type": "model",
+    "path": "Models/Structure/wooden_door.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 84,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "steel_door",
+    "type": "model",
+    "path": "Models/Structure/steel_door.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 84,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "glass_door",
+    "type": "model",
+    "path": "Models/Structure/glass_door.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 84,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "wooden_window",
+    "type": "model",
+    "path": "Models/Structure/wooden_window.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 84,
+    "quality": "procedural prototype mesh",
+    "parts": 7
+  },
+  {
+    "name": "aluminium_window",
+    "type": "model",
+    "path": "Models/Structure/aluminium_window.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 84,
+    "quality": "procedural prototype mesh",
+    "parts": 7
+  },
+  {
+    "name": "stairs",
+    "type": "model",
+    "path": "Models/Structure/stairs.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 180,
+    "quality": "procedural prototype mesh",
+    "parts": 15
+  },
+  {
+    "name": "balcony_railing",
+    "type": "model",
+    "path": "Models/Structure/balcony_railing.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 528,
+    "quality": "procedural prototype mesh",
+    "parts": 11
+  },
+  {
+    "name": "table",
+    "type": "model",
+    "path": "Models/Furniture/table.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 60,
+    "quality": "procedural prototype mesh",
+    "parts": 5
+  },
+  {
+    "name": "desk",
+    "type": "model",
+    "path": "Models/Furniture/desk.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 60,
+    "quality": "procedural prototype mesh",
+    "parts": 5
+  },
+  {
+    "name": "chair",
+    "type": "model",
+    "path": "Models/Furniture/chair.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 72,
+    "quality": "procedural prototype mesh",
+    "parts": 6
+  },
+  {
+    "name": "stool",
+    "type": "model",
+    "path": "Models/Furniture/stool.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 60,
+    "quality": "procedural prototype mesh",
+    "parts": 5
+  },
+  {
+    "name": "single_bed",
+    "type": "model",
+    "path": "Models/Furniture/single_bed.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 368,
+    "quality": "procedural prototype mesh",
+    "parts": 5
+  },
+  {
+    "name": "double_bed",
+    "type": "model",
+    "path": "Models/Furniture/double_bed.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 688,
+    "quality": "procedural prototype mesh",
+    "parts": 6
+  },
+  {
+    "name": "sofa",
+    "type": "model",
+    "path": "Models/Furniture/sofa.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 84,
+    "quality": "procedural prototype mesh",
+    "parts": 7
+  },
+  {
+    "name": "wardrobe",
+    "type": "model",
+    "path": "Models/Furniture/wardrobe.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 120,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "refrigerator",
+    "type": "model",
+    "path": "Models/Furniture/refrigerator.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 120,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "kitchen_cabinet",
+    "type": "model",
+    "path": "Models/Furniture/kitchen_cabinet.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 120,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "tv_unit",
+    "type": "model",
+    "path": "Models/Furniture/tv_unit.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 120,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "television",
+    "type": "model",
+    "path": "Models/Furniture/television.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 48,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "ceiling_fan",
+    "type": "model",
+    "path": "Models/Furniture/ceiling_fan.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 404,
+    "quality": "procedural prototype mesh",
+    "parts": 5
+  },
+  {
+    "name": "ceiling_light",
+    "type": "model",
+    "path": "Models/Furniture/ceiling_light.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 368,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "kitchen_sink",
+    "type": "model",
+    "path": "Models/Furniture/kitchen_sink.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 120,
+    "quality": "procedural prototype mesh",
+    "parts": 4
+  },
+  {
+    "name": "toilet",
+    "type": "model",
+    "path": "Models/Furniture/toilet.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 652,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "curtain",
+    "type": "model",
+    "path": "Models/Furniture/curtain.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 60,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "grass_clump",
+    "type": "model",
+    "path": "Models/Environment/grass_clump.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 240,
+    "quality": "procedural prototype mesh",
+    "parts": 12
+  },
+  {
+    "name": "weed",
+    "type": "model",
+    "path": "Models/Environment/weed.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 240,
+    "quality": "procedural prototype mesh",
+    "parts": 12
+  },
+  {
+    "name": "flower",
+    "type": "model",
+    "path": "Models/Environment/flower.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 1520,
+    "quality": "procedural prototype mesh",
+    "parts": 16
+  },
+  {
+    "name": "small_plant",
+    "type": "model",
+    "path": "Models/Environment/small_plant.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 240,
+    "quality": "procedural prototype mesh",
+    "parts": 12
+  },
+  {
+    "name": "stone",
+    "type": "model",
+    "path": "Models/Environment/stone.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 320,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "rock",
+    "type": "model",
+    "path": "Models/Environment/rock.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 320,
+    "quality": "procedural prototype mesh",
+    "parts": 1
+  },
+  {
+    "name": "construction_debris",
+    "type": "model",
+    "path": "Models/Environment/construction_debris.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 332,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "tree",
+    "type": "model",
+    "path": "Models/Environment/tree.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 2928,
+    "quality": "procedural prototype mesh",
+    "parts": 10
+  },
+  {
+    "name": "coconut_tree",
+    "type": "model",
+    "path": "Models/Environment/coconut_tree.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 3744,
+    "quality": "procedural prototype mesh",
+    "parts": 21
+  },
+  {
+    "name": "road_segment",
+    "type": "model",
+    "path": "Models/Environment/road_segment.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 72,
+    "quality": "procedural prototype mesh",
+    "parts": 6
+  },
+  {
+    "name": "boundary_wall",
+    "type": "model",
+    "path": "Models/Environment/boundary_wall.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 24,
+    "quality": "procedural prototype mesh",
+    "parts": 2
+  },
+  {
+    "name": "residential_house",
+    "type": "model",
+    "path": "Models/Environment/residential_house.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 60,
+    "quality": "procedural prototype mesh",
+    "parts": 5
+  },
+  {
+    "name": "tool_shed",
+    "type": "model",
+    "path": "Models/Environment/tool_shed.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 36,
+    "quality": "procedural prototype mesh",
+    "parts": 3
+  },
+  {
+    "name": "delivery_truck",
+    "type": "model",
+    "path": "Models/Machinery/delivery_truck.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 240,
+    "quality": "procedural prototype mesh",
+    "parts": 8
+  },
+  {
+    "name": "worker_proxy",
+    "type": "model",
+    "path": "Models/Characters/worker_proxy.glb",
+    "units": "metres",
+    "up": "Y",
+    "triangles": 868,
+    "quality": "procedural prototype mesh",
+    "parts": 9
+  },
+  {
+    "name": "red_soil",
+    "type": "texture_set",
+    "path": "Textures/red_soil",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "dry_soil",
+    "type": "texture_set",
+    "path": "Textures/dry_soil",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "grass",
+    "type": "texture_set",
+    "path": "Textures/grass",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "sand",
+    "type": "texture_set",
+    "path": "Textures/sand",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "gravel",
+    "type": "texture_set",
+    "path": "Textures/gravel",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "concrete",
+    "type": "texture_set",
+    "path": "Textures/concrete",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "wet_concrete",
+    "type": "texture_set",
+    "path": "Textures/wet_concrete",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "cement_plaster",
+    "type": "texture_set",
+    "path": "Textures/cement_plaster",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "red_brick",
+    "type": "texture_set",
+    "path": "Textures/red_brick",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "brick_wall",
+    "type": "texture_set",
+    "path": "Textures/brick_wall",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "steel",
+    "type": "texture_set",
+    "path": "Textures/steel",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "rusted_steel",
+    "type": "texture_set",
+    "path": "Textures/rusted_steel",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "wood",
+    "type": "texture_set",
+    "path": "Textures/wood",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "plywood",
+    "type": "texture_set",
+    "path": "Textures/plywood",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "white_paint",
+    "type": "texture_set",
+    "path": "Textures/white_paint",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "blue_paint",
+    "type": "texture_set",
+    "path": "Textures/blue_paint",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "cream_paint",
+    "type": "texture_set",
+    "path": "Textures/cream_paint",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "marble",
+    "type": "texture_set",
+    "path": "Textures/marble",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "granite",
+    "type": "texture_set",
+    "path": "Textures/granite",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "ceramic_tile",
+    "type": "texture_set",
+    "path": "Textures/ceramic_tile",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "wood_floor",
+    "type": "texture_set",
+    "path": "Textures/wood_floor",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "asphalt",
+    "type": "texture_set",
+    "path": "Textures/asphalt",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "fabric",
+    "type": "texture_set",
+    "path": "Textures/fabric",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "glass",
+    "type": "texture_set",
+    "path": "Textures/glass",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "roof_tile",
+    "type": "texture_set",
+    "path": "Textures/roof_tile",
+    "size": 512,
+    "maps": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic"
+    ]
+  },
+  {
+    "name": "footstep_soil",
+    "type": "audio",
+    "path": "Audio/footstep_soil.wav",
+    "seconds": 0.32,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "footstep_concrete",
+    "type": "audio",
+    "path": "Audio/footstep_concrete.wav",
+    "seconds": 0.23,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "dig_shovel",
+    "type": "audio",
+    "path": "Audio/dig_shovel.wav",
+    "seconds": 0.65,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "grass_cut",
+    "type": "audio",
+    "path": "Audio/grass_cut.wav",
+    "seconds": 0.6,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "pickaxe_hit",
+    "type": "audio",
+    "path": "Audio/pickaxe_hit.wav",
+    "seconds": 0.4,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "hammer_hit",
+    "type": "audio",
+    "path": "Audio/hammer_hit.wav",
+    "seconds": 0.3,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "brick_place",
+    "type": "audio",
+    "path": "Audio/brick_place.wav",
+    "seconds": 0.25,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "mortar_spread",
+    "type": "audio",
+    "path": "Audio/mortar_spread.wav",
+    "seconds": 0.7,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "mixer_loop",
+    "type": "audio",
+    "path": "Audio/mixer_loop.wav",
+    "seconds": 4,
+    "quality": "synthetic sound effect",
+    "loop_candidate": true
+  },
+  {
+    "name": "concrete_pour",
+    "type": "audio",
+    "path": "Audio/concrete_pour.wav",
+    "seconds": 2,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "water_pour",
+    "type": "audio",
+    "path": "Audio/water_pour.wav",
+    "seconds": 2,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "paint_roller",
+    "type": "audio",
+    "path": "Audio/paint_roller.wav",
+    "seconds": 0.8,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "door_open",
+    "type": "audio",
+    "path": "Audio/door_open.wav",
+    "seconds": 0.8,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "door_close",
+    "type": "audio",
+    "path": "Audio/door_close.wav",
+    "seconds": 0.4,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "furniture_move",
+    "type": "audio",
+    "path": "Audio/furniture_move.wav",
+    "seconds": 0.7,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "rain_loop",
+    "type": "audio",
+    "path": "Audio/rain_loop.wav",
+    "seconds": 5,
+    "quality": "synthetic sound effect",
+    "loop_candidate": true
+  },
+  {
+    "name": "wind_loop",
+    "type": "audio",
+    "path": "Audio/wind_loop.wav",
+    "seconds": 5,
+    "quality": "synthetic sound effect",
+    "loop_candidate": true
+  },
+  {
+    "name": "birds_loop",
+    "type": "audio",
+    "path": "Audio/birds_loop.wav",
+    "seconds": 5,
+    "quality": "synthetic sound effect",
+    "loop_candidate": true
+  },
+  {
+    "name": "ui_click",
+    "type": "audio",
+    "path": "Audio/ui_click.wav",
+    "seconds": 0.12,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "purchase_success",
+    "type": "audio",
+    "path": "Audio/purchase_success.wav",
+    "seconds": 0.5,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "error",
+    "type": "audio",
+    "path": "Audio/error.wav",
+    "seconds": 0.3,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "stage_complete",
+    "type": "audio",
+    "path": "Audio/stage_complete.wav",
+    "seconds": 1.2,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "wheelbarrow_roll",
+    "type": "audio",
+    "path": "Audio/wheelbarrow_roll.wav",
+    "seconds": 2,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "saw_cut",
+    "type": "audio",
+    "path": "Audio/saw_cut.wav",
+    "seconds": 0.8,
+    "quality": "synthetic sound effect",
+    "loop_candidate": false
+  },
+  {
+    "name": "app_icon",
+    "type": "image",
+    "path": "UI/Branding/app_icon.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "name": "game_logo",
+    "type": "image",
+    "path": "UI/Branding/game_logo.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "name": "loading_1",
+    "type": "image",
+    "path": "UI/Branding/loading_1.png",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "name": "loading_2",
+    "type": "image",
+    "path": "UI/Branding/loading_2.png",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "name": "loading_3",
+    "type": "image",
+    "path": "UI/Branding/loading_3.png",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "name": "loading_4",
+    "type": "image",
+    "path": "UI/Branding/loading_4.png",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "name": "loading_5",
+    "type": "image",
+    "path": "UI/Branding/loading_5.png",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "name": "main_menu_background",
+    "type": "image",
+    "path": "UI/Branding/main_menu_background.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "name": "promo_banner",
+    "type": "image",
+    "path": "UI/Branding/promo_banner.png",
+    "size": [
+      1200,
+      630
+    ]
+  },
+  {
+    "name": "splash_screen",
+    "type": "image",
+    "path": "UI/Branding/splash_screen.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "name": "aluminium_window",
+    "type": "image",
+    "path": "UI/Icons/aluminium_window.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "axe",
+    "type": "image",
+    "path": "UI/Icons/axe.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "balcony_railing",
+    "type": "image",
+    "path": "UI/Icons/balcony_railing.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "beam",
+    "type": "image",
+    "path": "UI/Icons/beam.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "boundary_wall",
+    "type": "image",
+    "path": "UI/Icons/boundary_wall.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "brick",
+    "type": "image",
+    "path": "UI/Icons/brick.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ceiling_fan",
+    "type": "image",
+    "path": "UI/Icons/ceiling_fan.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ceiling_light",
+    "type": "image",
+    "path": "UI/Icons/ceiling_light.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "cement_bag",
+    "type": "image",
+    "path": "UI/Icons/cement_bag.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "chair",
+    "type": "image",
+    "path": "UI/Icons/chair.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "coconut_tree",
+    "type": "image",
+    "path": "UI/Icons/coconut_tree.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "concrete_block",
+    "type": "image",
+    "path": "UI/Icons/concrete_block.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "concrete_mixer",
+    "type": "image",
+    "path": "UI/Icons/concrete_mixer.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "concrete_slab",
+    "type": "image",
+    "path": "UI/Icons/concrete_slab.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "construction_debris",
+    "type": "image",
+    "path": "UI/Icons/construction_debris.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "crowbar",
+    "type": "image",
+    "path": "UI/Icons/crowbar.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "curtain",
+    "type": "image",
+    "path": "UI/Icons/curtain.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "delivery_truck",
+    "type": "image",
+    "path": "UI/Icons/delivery_truck.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "desk",
+    "type": "image",
+    "path": "UI/Icons/desk.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "double_bed",
+    "type": "image",
+    "path": "UI/Icons/double_bed.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "electrical_conduit",
+    "type": "image",
+    "path": "UI/Icons/electrical_conduit.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "floor_tile",
+    "type": "image",
+    "path": "UI/Icons/floor_tile.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "flower",
+    "type": "image",
+    "path": "UI/Icons/flower.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "formwork_panel",
+    "type": "image",
+    "path": "UI/Icons/formwork_panel.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "glass_door",
+    "type": "image",
+    "path": "UI/Icons/glass_door.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "glass_panel",
+    "type": "image",
+    "path": "UI/Icons/glass_panel.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "grass_clump",
+    "type": "image",
+    "path": "UI/Icons/grass_clump.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "grass_cutter",
+    "type": "image",
+    "path": "UI/Icons/grass_cutter.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "gravel_pile",
+    "type": "image",
+    "path": "UI/Icons/gravel_pile.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "hammer",
+    "type": "image",
+    "path": "UI/Icons/hammer.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "hoe",
+    "type": "image",
+    "path": "UI/Icons/hoe.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "kitchen_cabinet",
+    "type": "image",
+    "path": "UI/Icons/kitchen_cabinet.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "kitchen_sink",
+    "type": "image",
+    "path": "UI/Icons/kitchen_sink.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ladder",
+    "type": "image",
+    "path": "UI/Icons/ladder.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "measuring_tape",
+    "type": "image",
+    "path": "UI/Icons/measuring_tape.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "mortar_bucket",
+    "type": "image",
+    "path": "UI/Icons/mortar_bucket.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "paint_brush",
+    "type": "image",
+    "path": "UI/Icons/paint_brush.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "paint_bucket",
+    "type": "image",
+    "path": "UI/Icons/paint_bucket.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "paint_roller",
+    "type": "image",
+    "path": "UI/Icons/paint_roller.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "pickaxe",
+    "type": "image",
+    "path": "UI/Icons/pickaxe.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "pillar",
+    "type": "image",
+    "path": "UI/Icons/pillar.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "rake",
+    "type": "image",
+    "path": "UI/Icons/rake.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "rebar_cage",
+    "type": "image",
+    "path": "UI/Icons/rebar_cage.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "refrigerator",
+    "type": "image",
+    "path": "UI/Icons/refrigerator.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "residential_house",
+    "type": "image",
+    "path": "UI/Icons/residential_house.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "road_segment",
+    "type": "image",
+    "path": "UI/Icons/road_segment.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "rock",
+    "type": "image",
+    "path": "UI/Icons/rock.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "sand_pile",
+    "type": "image",
+    "path": "UI/Icons/sand_pile.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "scaffolding",
+    "type": "image",
+    "path": "UI/Icons/scaffolding.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "shovel",
+    "type": "image",
+    "path": "UI/Icons/shovel.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "single_bed",
+    "type": "image",
+    "path": "UI/Icons/single_bed.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "small_plant",
+    "type": "image",
+    "path": "UI/Icons/small_plant.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "sofa",
+    "type": "image",
+    "path": "UI/Icons/sofa.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "soil_pile",
+    "type": "image",
+    "path": "UI/Icons/soil_pile.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "spade",
+    "type": "image",
+    "path": "UI/Icons/spade.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "spirit_level",
+    "type": "image",
+    "path": "UI/Icons/spirit_level.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "stairs",
+    "type": "image",
+    "path": "UI/Icons/stairs.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "steel_door",
+    "type": "image",
+    "path": "UI/Icons/steel_door.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "steel_rebar",
+    "type": "image",
+    "path": "UI/Icons/steel_rebar.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "stone",
+    "type": "image",
+    "path": "UI/Icons/stone.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "stool",
+    "type": "image",
+    "path": "UI/Icons/stool.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "switchboard",
+    "type": "image",
+    "path": "UI/Icons/switchboard.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "table",
+    "type": "image",
+    "path": "UI/Icons/table.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "television",
+    "type": "image",
+    "path": "UI/Icons/television.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "toilet",
+    "type": "image",
+    "path": "UI/Icons/toilet.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "tool_shed",
+    "type": "image",
+    "path": "UI/Icons/tool_shed.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "tree",
+    "type": "image",
+    "path": "UI/Icons/tree.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "trowel",
+    "type": "image",
+    "path": "UI/Icons/trowel.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "tv_unit",
+    "type": "image",
+    "path": "UI/Icons/tv_unit.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_back",
+    "type": "image",
+    "path": "UI/Icons/ui_back.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_blueprint",
+    "type": "image",
+    "path": "UI/Icons/ui_blueprint.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_camera",
+    "type": "image",
+    "path": "UI/Icons/ui_camera.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_check",
+    "type": "image",
+    "path": "UI/Icons/ui_check.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_close",
+    "type": "image",
+    "path": "UI/Icons/ui_close.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_interact",
+    "type": "image",
+    "path": "UI/Icons/ui_interact.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_inventory",
+    "type": "image",
+    "path": "UI/Icons/ui_inventory.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_jump",
+    "type": "image",
+    "path": "UI/Icons/ui_jump.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_pause",
+    "type": "image",
+    "path": "UI/Icons/ui_pause.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_play",
+    "type": "image",
+    "path": "UI/Icons/ui_play.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_progress",
+    "type": "image",
+    "path": "UI/Icons/ui_progress.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_rotate",
+    "type": "image",
+    "path": "UI/Icons/ui_rotate.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_run",
+    "type": "image",
+    "path": "UI/Icons/ui_run.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_settings",
+    "type": "image",
+    "path": "UI/Icons/ui_settings.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_store",
+    "type": "image",
+    "path": "UI/Icons/ui_store.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_wallet",
+    "type": "image",
+    "path": "UI/Icons/ui_wallet.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "ui_warning",
+    "type": "image",
+    "path": "UI/Icons/ui_warning.png",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "name": "wardrobe",
+    "type": "image",
+    "path": "UI/Icons/wardrobe.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "water_bucket",
+    "type": "image",
+    "path": "UI/Icons/water_bucket.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "water_pipe",
+    "type": "image",
+    "path": "UI/Icons/water_pipe.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "water_tank",
+    "type": "image",
+    "path": "UI/Icons/water_tank.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "weed",
+    "type": "image",
+    "path": "UI/Icons/weed.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "wheelbarrow",
+    "type": "image",
+    "path": "UI/Icons/wheelbarrow.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "wood_plank",
+    "type": "image",
+    "path": "UI/Icons/wood_plank.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "wooden_door",
+    "type": "image",
+    "path": "UI/Icons/wooden_door.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "wooden_window",
+    "type": "image",
+    "path": "UI/Icons/wooden_window.png",
+    "size": [
+      256,
+      256
+    ]
+  },
+  {
+    "name": "worker_proxy",
+    "type": "image",
+    "path": "UI/Icons/worker_proxy.png",
+    "size": [
+      256,
+      256
+    ]
+  }
+]

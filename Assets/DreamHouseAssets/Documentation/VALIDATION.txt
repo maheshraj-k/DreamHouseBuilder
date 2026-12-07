@@ -1,0 +1,1 @@
+All 79 GLB files parsed as nonempty trimesh scenes. All PNG files verified using Pillow. All 24 WAV files opened and contained samples at 44.1 kHz. Unity runtime/import and Android tests were not performed.
